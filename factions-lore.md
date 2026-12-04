@@ -84,6 +84,8 @@ Some Ackirbians survived. Their current whereabouts, activities, and relationshi
 
 It is claimed, but not confirmed, that Ackirbia's leader survived and may still be around. There is little to nothing left of the empire itself regardless of whether the leader survived. No reliable account establishes where the leader went, how they survived, or what they did afterward. The leader's fate and the survivors' lives remain unresolved mysteries, not invitations to invent a definitive explanation.
 
+Ackirbia's pursuit of Sabrina also reached people believed to have encountered or supported her. In periods when Sabrina was weakened and being hunted, a few of her friends sheltered her. This establishes the existence of aid to Sabrina, but not that those friends belonged to a formal faction, shared her aims, or were proven collaborators. Their identities and the particular incidents remain unspecified. For Sabrina's personal relationships, see [Characters](characters.md#sabrina); the broader chronology remains in [History](history.md#sabrinas-pursuit-and-personal-ties).
+
 ### Ackirbia after Asgard's destruction
 
 Asgard's destruction left Ackirbia fearing that Sabrina might return or threaten it again. Ackirbia's response included major military expansion, weapons research, and shipbuilding. Its security response was highly visible: it openly investigated people who had encountered Sabrina and scrutinized people suspected of supporting or siding with her. The investigation effort reflected genuine fear of Sabrina, but suspicion sometimes led to poor judgments.

@@ -89,6 +89,12 @@ The Great War was followed by a period of rebuilding, but the record for the wid
 
 **Inference:** The abrupt thinning of records from multiple communities suggests that the loss affected historical memory as well as population and settlements. It may be that substantial documentation disappeared alongside Generation 1. That pattern does not tell us whether records were physically destroyed, abandoned, or simply no longer preserved, and it cannot identify the cause of the generation's end.
 
+### Sabrina's pursuit and personal ties
+
+At an unspecified point after Sabrina became Dark Lord Sabrina, Ackirbia hunted or investigated her following the destruction of Asgard and amid fear that she might return. During periods when Sabrina was weakened and being hunted, a few of her closest friends sheltered her. Some friends continued trying to connect with her despite being at least somewhat frightened of her transformation. Sabrina treated them as she had before, sometimes visited them, and never harmed them. Their continued relationship was strained by the gap between their friend as they remembered her and her demi-goddess status and continuing pursuit of revenge and destruction. Shelter does not by itself establish that these friends endorsed Sabrina's aims or were members of an organized faction.
+
+The precise dates, locations, duration, and sequence of the hunts and refuge episodes are unknown. These personal events do not establish when Sabrina was weakened, how she became so, or the circumstances of any particular pursuit. See [Sabrina](characters.md#sabrina) and [Ackirbia](factions-lore.md#ackirbia).
+
 ### Chronology at a glance
 
 1. **2016:** An organized force estimated at 50–60 invaders attacks a population estimated at 20–25 defenders. Approximately 900 deaths are recorded across the conflict; the count is not a number of individual people.
