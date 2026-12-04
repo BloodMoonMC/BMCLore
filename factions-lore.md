@@ -32,7 +32,7 @@ The final stand was marked by a shared aim: defend Asgard and kill the invaders.
 
 After the war, Legio's surviving members tried to rebuild their settlement. They partially reconstructed the town, but losses of people and material prevented a full recovery. Legio remained recognizable for a time, yet it no longer had the manpower and resources that had supported its former size, prosperity, and defenses.
 
-Blood Moons consequently became more difficult for the weakened community to resist. This is a statement about Legio's diminished ability to withstand them, not a claim that the war caused, summoned, or altered the Blood Moon phenomenon. The phenomenon's established nature and unresolved questions are documented in [Blood Moon Lore](sources/bloodmoon-lore.md).
+Blood Moons consequently became more difficult for the weakened community to resist. This is a statement about Legio's diminished ability to withstand them, not a claim that the war caused, summoned, or altered the Blood Moon phenomenon. The phenomenon's established nature and unresolved questions are documented in [Blood Moon Lore](bloodmoon-lore.md).
 
 ### Disappearance and competing accounts
 
@@ -78,7 +78,7 @@ The revolt exposed the limits of imperial control and became a central part of A
 
 ### Destruction and aftermath
 
-Ackirbia was destroyed by Sabrina, in association with an exceptional Blood Moon. The empire was left with little or nothing of its former substance and ceased to exist as a functioning power. The destruction of the empire is established; the precise sequence, timing, and full mechanism of the final event are not. Do not expand the exceptional Blood Moon into a general explanation for other historical losses. The established nature of Blood Moons, Sabrina's witnessed ability to trigger some of them, and the limits of what is known are set out in [Blood Moon Lore](sources/bloodmoon-lore.md).
+Ackirbia was destroyed by Sabrina, in association with an exceptional Blood Moon. The empire was left with little or nothing of its former substance and ceased to exist as a functioning power. The destruction of the empire is established; the precise sequence, timing, and full mechanism of the final event are not. Do not expand the exceptional Blood Moon into a general explanation for other historical losses. The established nature of Blood Moons, Sabrina's witnessed ability to trigger some of them, and the limits of what is known are set out in [Blood Moon Lore](bloodmoon-lore.md).
 
 Some Ackirbians survived. Their current whereabouts, activities, and relationships are unknown. It is considered likely that most continued as ordinary players, but this is a probable interpretation rather than a documented collective fate. There is no established successor government, organized restoration, or surviving central Ackirbian authority.
 
