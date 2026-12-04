@@ -52,6 +52,16 @@ The available account does not establish Legio's founding date, the founders' na
 
 Ackirbia began as a personal coastal settlement and grew into a trading town. Its early identity was closely tied to the sea: maritime exploration, shipbuilding, and trade were central to its development. It maintained neutrality during its early period. The available account does not establish its founder's name, the exact founding date, the original town's layout, the extent of its territory, or the terms of any specific trade or diplomatic agreement.
 
+### Asgard and Ackirbia's communal responsibilities
+
+Asgard was the communal capital of the server as a whole, not Ackirbia's territory or a factional possession. It was intended as a fortified refuge where anyone could seek safety from the Blood Moons, and as a shared social, trading, and diplomatic center. Ackirbia's leader and other Ackirbians built and maintained approximately 75 percent of it. The leader became its unofficial coordinator, making practical decisions and organizing its upkeep and activities, but Asgard did not impose political authority over the wider world. Most permanent residents happened to be Ackirbian, while people from other communities also lived, visited, traded, and participated there.
+
+Ackirbia handled much of Asgard's day-to-day operation and consequently facilitated much of its trade, although this was a matter of practical involvement rather than exclusive ownership or a trade monopoly. Trusted people responsible for Asgard's operations could facilitate transactions. Other factions generally focused on their own lands and projects but were not excluded from Asgard's communal life. Asgard also provided a neutral venue for faction-leader meetings, negotiations, and diplomacy. Its practical administration and unofficial leadership should not be mistaken for a formal Ackirbian annexation or a distinct Asgard faction. The full place account is in [places-lore.md](places-lore.md#asgard).
+
+### Great War commitment and postwar development
+
+Ackirbia's defensive role at Asgard was shaped by the Great War. When a major breach nearly overwhelmed the defenders, Ackirbia's leader initiated the decisive potion counterattack. After the war, Asgard was repaired mostly by Ackirbia, and the community continued to maintain and develop the shared fortress. This included the later secret passages, the advanced shield generator, and the underground complex. Ackirbia also used Asgard's Laboratory for research and development, while the Arsenal and Archive preserved powerful equipment and custom items for the wider community's continuity. The postwar fortress and its facilities are described in [Asgard](places-lore.md#asgard); the broader chronology is in [History](history.md#the-great-war-of-2016).
+
 ### The Great War and rebuilding
 
 During the Great War of 2016, Ackirbia was nearly destroyed and its ships were destroyed. The surviving Ackirbians evacuated to Asgard. In the defense of Asgard, when a major breach brought the defenders close to defeat, Ackirbia's leader launched a devastating counterattack using potions. This contribution is established, but the leader's name, potion types, number of ships and evacuees, detailed tactics, and Ackirbia's casualty total are not recorded. The wider campaign and its limits are described in [History](history.md#the-great-war-of-2016).
@@ -94,7 +104,7 @@ The investigations were prompted by mistaken evidence or suspicion, not delibera
 
 Ackirbia's heightened investigative posture eventually eased significantly. It did not return to the comparatively relaxed posture it had maintained before Asgard's destruction. The episode therefore marks a lasting shift in Ackirbia's threat perception, even though the most intense scrutiny did not continue indefinitely. The chronology and the distinction between the confirmed event and unresolved details are set out in [History](history.md#asgard-destruction-and-ackirbias-response); the place account is in [Asgard](places-lore.md#asgard).
 
-The Blood Sentinels are associated with this period, but their exact relationship to Ackirbia's response is not preserved in the available account. The record does not establish whether they conducted investigations, carried out military duties, developed weapons, or had another function. See [Blood Sentinels](#blood-sentinels) for the limits of what is currently established.
+The Blood Sentinels were an elite defensive organization associated with Asgard and had oversight responsibilities for Sabrina's concealed containment facility alongside Ackirbia. Their established mission, selection, membership scale, and relationship with Ackirbia are described in [Blood Sentinels](#blood-sentinels). The record does not establish whether they directly conducted Ackirbia's post-destruction investigations or participated in its weapons research and shipbuilding.
 
 ### Evidence, server history, and open questions
 
@@ -112,9 +122,17 @@ Legio Fulmonata's surviving members were the most effective per fighter among th
 
 ## Blood Sentinels
 
-The Blood Sentinels are named in connection with the lore surrounding Asgard and Ackirbia's later response to its destruction. Their association with this period is established, but their institutional identity and actions are not described in the surviving account. No founding date, membership, leadership, size, location, chain of command, relationship to Ackirbia's government or armed forces, or specific mission is established here.
+The Blood Sentinels were an elite defensive military organization associated with Asgard. The tradition began in Generation 2, after the Great War of 2016, and continued until Asgard's destruction. It was primarily a practical defensive organization, not simply an honorary title. Approximately ten people belonged to it over its existence, with four forming its core group. The four core members were the most capable and active players.
 
-In particular, the title “Blood Sentinels” is not enough to conclude that the group caused or directed Ackirbia's investigations, conducted wrongful convictions, developed weapons, or belonged to a particular military branch. Those connections remain unknown unless further canon specifies them. For established post-destruction Ackirbian policy and its effects, see [Ackirbia after Asgard's destruction](#ackirbia-after-asgards-destruction), [Asgard](places-lore.md#asgard), and [the historical account](history.md#asgard-destruction-and-ackirbias-response).
+Members were hand-selected based on a combination of combat ability, PvP or mechanical skill, performance during the Great War, loyalty, trustworthiness, and reliability. A member could be particularly strong in either PvP or mechanical skill, or both; the selection was not based on a single narrow measure. Their responsibility was to come to Asgard's aid, or defend BloodMoonMC generally, if another invasion or major threat occurred.
+
+Membership was conferred through a formal invitation in a written book. There was no induction ceremony and no internal ranks. Outside of a conflict or major threat, members had no particular ongoing duties. Ackirbia made unique armor and helmets for the Sentinels and attempted to incorporate them into its own defensive organization, with some success. This relationship did not make the Sentinels simply another name for Ackirbia's military; they retained their distinct role as Asgard's elite defensive organization.
+
+The Blood Sentinels had oversight responsibilities concerning Sabrina's concealed imprisonment beneath Asgard, alongside Ackirbia. They visited the facility as part of their ordinary lives and responsibilities, rather than staffing it as a dedicated permanent guard force. The facility was designed to operate without constant attendance, with routine checkups and maintenance performed as a precaution. The identity of the people who originally imprisoned Sabrina is unknown. The four core Blood Sentinels are possible candidates, but this has not been confirmed. See [Asgard](places-lore.md#asgard).
+
+Some Blood Sentinels eventually participated in the revolt associated with Sabrina's release, but none directly attacked Asgard. Their participation in the revolt does not establish that they conspired with The Betrayer or participated in Sabrina's release. The Betrayer acted alone. The exact identities of the Sentinels, the full membership list, the dates of individual service, and the precise extent of their incorporation into Ackirbia's defensive organization remain unknown.
+
+For Asgard's defenses, destruction, and the sequence of Sabrina's release, see [Asgard](places-lore.md#asgard) and [History](history.md#asgard-destruction-and-ackirbias-response). For Ackirbia's later military and investigative response, see [Ackirbia after Asgard's destruction](#ackirbia-after-asgards-destruction).
 
 ## Former invaders who remained
 
