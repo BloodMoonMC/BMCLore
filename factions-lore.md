@@ -1,0 +1,106 @@
+# Factions and Civilizations
+
+## Legio Fulmonata
+
+**Status of this entry:** The broad arc of Legio Fulmonata's rise, wartime defeat, survival, attempted reconstruction, and eventual disappearance is established. Many particulars of its early history and organization were not preserved in the available account. Such gaps are left open below.
+
+### Overview
+
+Legio Fulmonata (abbreviated **LF**) was one of the largest, wealthiest, and most powerful communities of its age. It was a settled civilization with a town of its own and substantial accumulated resources. Before the Great War of 2016, it had also become exceptionally capable of defending itself against Blood Moons. Its population, defenses, and resources helped it survive attacks that could overwhelm smaller settlements.
+
+Legio's arc is not a simple account of immediate destruction. The Great War brought the loss of its home and a severe reduction in its people and material resources, but surviving members continued together for a time, fought at Asgard, and later attempted to rebuild. The reconstruction was only partial. Legio never recovered its former strength, and its final fate remains unknown. See [the Great War](history.md#the-great-war-of-2016) and [Asgard](places-lore.md#asgard).
+
+### Identity and community
+
+Legio Fulmonata was a recognizable community, not merely a name attached to its town or to a battlefield unit. Even after the fall of its home, its members remained identifiable as a group at Asgard. The surviving account names two founders, and establishes that both survived the fall of Legio. Their names, titles, individual roles, and later fates are not established here.
+
+Legio was once large and prosperous enough to possess considerable manpower and material wealth. The war cost it both. Many members were lost or scattered, and much of the community's equipment and material wealth was gone. The record does not give population totals, casualty figures, or a complete account of who survived.
+
+### Town and material strength
+
+Legio's town was its home and the principal settlement it later tried to reconstruct. It was destroyed or lost in the course of the Great War; the surviving account does not specify the precise manner, date, or extent of that destruction. Afterward, members managed to rebuild part of the town, but it never returned to its former size or prosperity.
+
+Before the war, Legio's large population, extensive defenses, and considerable resources made it unusually resilient during Blood Moons. These are broad capabilities, not evidence for a particular named fortification, military branch, doctrine, command hierarchy, or inventory. No such specifics are established in the available account.
+
+### War and the Asgard defense
+
+Legio was defeated in the Great War of 2016 and its members evacuated from their fallen home. The surviving members later fought at Asgard's final stand. On a per-fighter basis, Legio members killed more invaders and destroyed more enemy equipment than defenders from any other group. They also suffered heavy losses. This comparison concerns individual effectiveness; it does not establish that Legio had the largest total force, the greatest total number of kills, or the highest absolute casualties.
+
+The final stand was marked by a shared aim: defend Asgard and kill the invaders. Beyond the initial rally, it is unclear who followed whose orders, or whether anyone followed an overall chain of command at all. Some defenders were given specific tasks, including going out to collect or destroy equipment from fallen invaders. The record does not establish that Legio's founders commanded its fighters through the battle, nor that any one leader directed the entire defense. Legio's performance should therefore be attributed to its members as fighters, not to an undocumented military system. Further event context appears in [History](history.md#the-great-war-of-2016).
+
+### Reconstruction and decline
+
+After the war, Legio's surviving members tried to rebuild their settlement. They partially reconstructed the town, but losses of people and material prevented a full recovery. Legio remained recognizable for a time, yet it no longer had the manpower and resources that had supported its former size, prosperity, and defenses.
+
+Blood Moons consequently became more difficult for the weakened community to resist. This is a statement about Legio's diminished ability to withstand them, not a claim that the war caused, summoned, or altered the Blood Moon phenomenon. The phenomenon's established nature and unresolved questions are documented in [Blood Moon Lore](bloodmoon-lore.md).
+
+### Disappearance and competing accounts
+
+The historical record is incomplete and does not establish exactly what eventually happened to Legio Fulmonata. Some believe it was wiped out during a particularly strong Blood Moon, when its diminished defenses could no longer hold. Others say its remaining members died off over time. Various other rumors circulate. None is confirmed, and no account establishes whether survivors dispersed, joined other communities, or met some other fate.
+
+Legio's eventual disappearance from the record should not be confused with its wartime defeat: it survived the fall of its town, fought at Asgard, and attempted reconstruction. Its final days remain unresolved. See [History](history.md#postwar-reconstruction) for the chronology and [Asgard](places-lore.md#asgard) for the place associated with its final stand.
+
+### Unrecorded particulars
+
+The available account does not establish Legio's founding date, the founders' names, its precise location, its borders, its population, its government, its formal leadership or military organization, the names of its members, its diplomatic relationships, or the detailed construction of its defenses. It also does not establish the war's causes, Legio's opponents by name, the evacuation route, exact casualty or equipment totals, the date or duration of the reconstruction, or the date of Legio's disappearance. These matters remain open unless supported by additional canon.
+
+## Ackirbia
+
+**Status of this entry:** Ackirbia's broad rise, mature power, revolt, and destruction are established in the referenced conversation. Specific names, dates, quantities, and mechanisms not stated there remain unknown. This is the authoritative faction account; [places-lore.md](places-lore.md#ackirbia) describes the settlement and [history.md](history.md#ackirbias-rise-revolt-and-fall) places its arc in the wider chronology.
+
+### Overview and origins
+
+Ackirbia began as a personal coastal settlement and grew into a trading town. Its early identity was closely tied to the sea: maritime exploration, shipbuilding, and trade were central to its development. It maintained neutrality during its early period. The available account does not establish its founder's name, the exact founding date, the original town's layout, the extent of its territory, or the terms of any specific trade or diplomatic agreement.
+
+### The Great War and rebuilding
+
+During the Great War of 2016, Ackirbia was nearly destroyed and its ships were destroyed. The surviving Ackirbians evacuated to Asgard. In the defense of Asgard, when a major breach brought the defenders close to defeat, Ackirbia's leader launched a devastating counterattack using potions. This contribution is established, but the leader's name, potion types, number of ships and evacuees, detailed tactics, and Ackirbia's casualty total are not recorded. The wider campaign and its limits are described in [History](history.md#the-great-war-of-2016).
+
+After the war, Ackirbia rebuilt rapidly. In time it became the dominant power on the server. That rise followed a period of reconstruction and later expansion; the surviving account does not give a precise year-by-year sequence or quantify the resources available to it.
+
+### Government, wealth, and expansion
+
+Ackirbia developed into an empire under a leader who remained associated with it from its founding through its final destruction. The leader's identity is not established in the available account. Ackirbia accumulated great wealth, expanded its territory and influence, and became a major military and technological power. Its rise included industrialization and technological advancement, airships, military expansion, and a defensive doctrine. The scope of these developments is established at a broad level; particular inventions, units, campaigns, borders, laws, and institutional structures are not specified here.
+
+Ackirbia's rapid postwar recovery and wealth prompted suspicion about their sources. Such suspicions are part of the historical record as rumor and interpretation; they are not proof of a hidden cause, illicit activity, or any particular resource source. The full extent and origins of Ackirbia's wealth remain uncertain.
+
+### Mature empire and reputation
+
+At its height, Ackirbia combined industrial capacity, technological advantage, military strength, maritime capability, and airship power. It possessed a substantial industrial city, shipyards and a bay, and an island resort. The physical development of these places is recorded in [Places](places-lore.md#ackirbia). Ackirbia's strength and expansion gave it a complicated reputation: it was a wealthy and capable civilization, while its rise as a dominant empire and military power also shaped how others viewed it. The record does not establish a uniform opinion among other communities or a single explanation for its policies.
+
+Ackirbia had a defensive doctrine and was associated with neutrality in its earlier history. These facts should not be conflated into a claim that the mature empire was universally neutral or uninvolved in all conflicts; its later military expansion is also established. The precise change in policy and timing are not recorded.
+
+### Revolt
+
+A revolt arose against Ackirbia and escalated into armed conflict. Rebels established a headquarters and made repeated air assaults against Ackirbia. The revolt's existence, headquarters, repeated attacks, and escalation are established. The surviving account does not provide the rebels' names, exact organization, full list of grievances, numbers, dates, or a detailed account of the headquarters' location and defenses. Their motives and composition should not be supplied as settled fact beyond what is explicitly recorded.
+
+The revolt exposed the limits of imperial control and became a central part of Ackirbia's final period. It should not be treated as a complete explanation of every aspect of the empire's destruction: the precise chronology and circumstances of the end remain uncertain.
+
+### Destruction and aftermath
+
+Ackirbia was destroyed by Sabrina, in association with an exceptional Blood Moon. The empire was left with little or nothing of its former substance and ceased to exist as a functioning power. The destruction of the empire is established; the precise sequence, timing, and full mechanism of the final event are not. Do not expand the exceptional Blood Moon into a general explanation for other historical losses. The established nature of Blood Moons, Sabrina's witnessed ability to trigger some of them, and the limits of what is known are set out in [Blood Moon Lore](bloodmoon-lore.md).
+
+Some Ackirbians survived. Their current whereabouts, activities, and relationships are unknown. It is considered likely that most continued as ordinary players, but this is a probable interpretation rather than a documented collective fate. There is no established successor government, organized restoration, or surviving central Ackirbian authority.
+
+It is claimed, but not confirmed, that Ackirbia's leader survived and may still be around. There is little to nothing left of the empire itself regardless of whether the leader survived. No reliable account establishes where the leader went, how they survived, or what they did afterward. The leader's fate and the survivors' lives remain unresolved mysteries, not invitations to invent a definitive explanation.
+
+### Evidence, server history, and open questions
+
+This lore adapts real player, build, and server events into an in-world history. Where the account identifies a concrete player/build/server circumstance, that circumstance is real-world server history; the faction's political motives and the supernatural interpretation belong to the fiction. No specific technical cause for Ackirbia's destruction is established here beyond the in-world account of Sabrina and the exceptional Blood Moon. Do not invent administrative or gameplay explanations to fill the gaps, or claim that a technical circumstance was itself an in-world cause.
+
+Open matters include the leader's identity and fate; the founding and fall dates; the full terms of Ackirbia's government; the exact sources and extent of its wealth; the details of its industrial and military technologies; the chronology and causes of its expansion; the revolt's leadership, grievances, and exact course; whether Sabrina used an attempted alliance to locate the rebels; the exact circumstances and chronology of the empire's final destruction; and the present lives of surviving Ackirbians. Reports about these matters should be labeled as claims, suspicions, or uncertain records unless confirmed. The attempted alliance and any connection between it and the rebels' discovery remain an unresolved suspicion, not established fact.
+
+## The defenders
+
+The defenders were the people and surviving communities who gathered to resist the invasion, with Asgard as their principal stronghold. The estimated force was approximately 20–25 defenders against approximately 50–60 invaders. These are approximate population/force estimates, not exact rosters; the account does not establish whether the numbers remained constant throughout the conflict.
+
+Defenders shared the objective of defending Asgard and killing the invaders. The evidence records some specific assignments, such as collecting or destroying equipment from fallen invaders, but does not establish a unified command structure or an overall commander. The decisive defense involved an assault lasting roughly two to three hours, a breach that nearly caused defeat, Ackirbia's leader's potion counterattack, and a later shift in the defenders' favor through attrition, equipment recovery, and control of the invaders' remaining respawn location. The exact order and mechanics are unknown.
+
+Legio Fulmonata's surviving members were the most effective per fighter among the defending groups in kills and enemy equipment destroyed, and suffered heavy losses. This does not establish that Legio had the largest contingent or highest total casualties. The records do not identify every defending community or individual. See [Asgard](places-lore.md#asgard) and the complete [history](history.md#the-great-war-of-2016).
+
+## Former invaders who remained
+
+Most invaders eventually left or were banned. Approximately two to four former invaders switched sides and were allowed to remain after the war. This is the extent of the established account. It does not identify them, explain why they changed sides, specify when they did so, or establish their later status, relationships, or fate. They are remembered as former invaders who remained, not as evidence about the invasion's unknown origins or motives.
+
+For the sequence of the war's end, see [history](history.md#the-end-of-the-war). The account does not establish whether these people joined Ackirbia, Legio Fulmonata, or any other named community.
+
