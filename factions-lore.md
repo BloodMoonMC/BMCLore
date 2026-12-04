@@ -38,7 +38,7 @@ Blood Moons consequently became more difficult for the weakened community to res
 
 The historical record is incomplete and does not establish exactly what eventually happened to Legio Fulmonata. Some believe it was wiped out during a particularly strong Blood Moon, when its diminished defenses could no longer hold. Others say its remaining members died off over time. Various other rumors circulate. None is confirmed, and no account establishes whether survivors dispersed, joined other communities, or met some other fate.
 
-Legio's eventual disappearance from the record should not be confused with its wartime defeat: it survived the fall of its town, fought at Asgard, and attempted reconstruction. Its final days remain unresolved. See [History](history.md#postwar-reconstruction) for the chronology and [Asgard](places-lore.md#asgard) for the place associated with its final stand.
+Legio's eventual disappearance from the record should not be confused with its wartime defeat: it survived the fall of its town, fought at Asgard, and attempted reconstruction. Its final days remain unresolved. See [History](history.md#the-great-war-of-2016) for the chronology and [Asgard](places-lore.md#asgard) for the place associated with its final stand.
 
 ### Unrecorded particulars
 
@@ -62,8 +62,6 @@ Ackirbia handled much of Asgard's day-to-day operation and consequently facilita
 
 Ackirbia's defensive role at Asgard was shaped by the Great War. When a major breach nearly overwhelmed the defenders, Ackirbia's leader initiated the decisive potion counterattack. After the war, Asgard was repaired mostly by Ackirbia, and the community continued to maintain and develop the shared fortress. This included the later secret passages, the advanced shield generator, and the underground complex. Ackirbia also used Asgard's Laboratory for research and development, while the Arsenal and Archive preserved powerful equipment and custom items for the wider community's continuity. The postwar fortress and its facilities are described in [Asgard](places-lore.md#asgard); the broader chronology is in [History](history.md#the-great-war-of-2016).
 
-Following the Great War, Ackirbia vowed that once it had sufficiently industrialized and militarized, it would become a defender of Asgard. This was a commitment toward a future role, not a claim that Ackirbia had already reached that level of industrial or military development at the time.
-
 ### The Great War and rebuilding
 
 During the Great War of 2016, Ackirbia was nearly destroyed and its ships were destroyed. The surviving Ackirbians evacuated to Asgard. In the defense of Asgard, when a major breach brought the defenders close to defeat, Ackirbia's leader launched a devastating counterattack using potions. This contribution is established, but the leader's name, potion types, number of ships and evacuees, detailed tactics, and Ackirbia's casualty total are not recorded. The wider campaign and its limits are described in [History](history.md#the-great-war-of-2016).
@@ -74,7 +72,7 @@ After the war, Ackirbia rebuilt rapidly. In time it became the dominant power on
 
 At an unspecified point in Ackirbia's history, two players had repeatedly attacked and griefed another group. Ackirbia decided to intervene and stop the attacks by striking the griefers' base with airships. The information Ackirbia had about the location of the intended target was faulty. The airships instead struck and destroyed the home of one of Sabrina's close friends.
 
-The strike killed the friend who lived there and all of the home's pets. There were many pets, and Sabrina was particularly fond of several of them. The destruction was therefore not merely a mistaken attack on an empty or replaceable structure: it killed a person and the animals kept in that home, and devastated the surviving residents and those close to them.
+The strike killed the friend who owned the home and all of the household's pets. There were many pets, and Sabrina was particularly fond of several of them. The destruction was therefore not merely a mistaken attack on a structure: it killed the homeowner and the animals kept in that home, devastating the surviving residents and those close to them. Sabrina was overwhelmed by grief and confusion when she learned of the loss. The incident further damaged her already deteriorating faith in Ackirbia and the wider world.
 
 Ackirbia did not initially accept that it had struck the wrong location. It believed people who reported the mistake were lying. Eventually, the facts became clear and Ackirbia fully acknowledged its error. It apologized and gave monetary compensation to the surviving residents. They were also allowed to build a pink-themed café they had been planning for weeks. The café, named **MaidDonald's**, was built inside Asgard so that everyone would see it. The residents had originally intended to build it near their home before it was destroyed. See [MaidDonald's café](places-lore.md#maiddonalds-café) for its place-specific account.
 
@@ -108,7 +106,7 @@ Some Ackirbians survived. Their current whereabouts, activities, and relationshi
 
 It is claimed, but not confirmed, that Ackirbia's leader survived and may still be around. There is little to nothing left of the empire itself regardless of whether the leader survived. No reliable account establishes where the leader went, how they survived, or what they did afterward. The leader's fate and the survivors' lives remain unresolved mysteries, not invitations to invent a definitive explanation.
 
-Ackirbia's pursuit of Sabrina also reached people believed to have encountered or supported her. In periods when Sabrina was weakened and being hunted, a few of her friends sheltered her. This establishes the existence of aid to Sabrina, but not that those friends belonged to a formal faction, shared her aims, or were proven collaborators. Their identities and the particular incidents remain unspecified. For Sabrina's personal relationships, see [Characters](characters.md#sabrina); the broader chronology remains in [History](history.md#sabrinas-pursuit-and-personal-ties).
+Ackirbia's pursuit of Sabrina also reached people believed to have encountered or supported her. In periods when Sabrina was weakened and being hunted, a few of her friends sheltered her. This establishes the existence of aid to Sabrina, but not that those friends belonged to a formal faction, shared her aims, or were proven collaborators. Their identities and the particular incidents remain unspecified. For Sabrina's personal relationships, see [Characters](characters.md#sabrina); the broader chronology remains in [History](history.md#sabrinas-personal-history).
 
 ### Ackirbia after Asgard's destruction
 
@@ -116,7 +114,7 @@ Asgard's destruction left Ackirbia fearing that Sabrina might return or threaten
 
 The investigations were prompted by mistaken evidence or suspicion, not deliberate fabrication or a proven pattern of investigators abusing their authority. Some innocent people were nevertheless wrongfully convicted. These cases, in particular, caused friction between Ackirbia and members of the wider community. The record does not identify the people investigated, the number or duration of convictions, the evidence involved, or any formal review or remedy.
 
-Ackirbia's heightened investigative posture eventually eased significantly. It did not return to the comparatively relaxed posture it had maintained before Asgard's destruction. The episode therefore marks a lasting shift in Ackirbia's threat perception, even though the most intense scrutiny did not continue indefinitely. The chronology and the distinction between the confirmed event and unresolved details are set out in [History](history.md#asgard-destruction-and-ackirbias-response); the place account is in [Asgard](places-lore.md#asgard).
+Ackirbia's heightened investigative posture eventually eased significantly. It did not return to the comparatively relaxed posture it had maintained before Asgard's destruction. The episode therefore marks a lasting shift in Ackirbia's threat perception, even though the most intense scrutiny did not continue indefinitely. The chronology and the distinction between the confirmed event and unresolved details are set out in [History](history.md#asgards-destruction-and-ackirbias-response); the place account is in [Asgard](places-lore.md#asgard).
 
 The Blood Sentinels were an elite defensive organization associated with Asgard and had oversight responsibilities for Sabrina's concealed containment facility alongside Ackirbia. Their established mission, selection, membership scale, and relationship with Ackirbia are described in [Blood Sentinels](#blood-sentinels). The record does not establish whether they directly conducted Ackirbia's post-destruction investigations or participated in its weapons research and shipbuilding.
 
@@ -146,7 +144,7 @@ The Blood Sentinels had oversight responsibilities concerning Sabrina's conceale
 
 Some Blood Sentinels eventually participated in the revolt associated with Sabrina's release, but none directly attacked Asgard. Their participation in the revolt does not establish that they conspired with The Betrayer or participated in Sabrina's release. The Betrayer acted alone. The exact identities of the Sentinels, the full membership list, the dates of individual service, and the precise extent of their incorporation into Ackirbia's defensive organization remain unknown.
 
-For Asgard's defenses, destruction, and the sequence of Sabrina's release, see [Asgard](places-lore.md#asgard) and [History](history.md#asgard-destruction-and-ackirbias-response). For Ackirbia's later military and investigative response, see [Ackirbia after Asgard's destruction](#ackirbia-after-asgards-destruction).
+For Asgard's defenses, destruction, and the sequence of Sabrina's release, see [Asgard](places-lore.md#asgard) and [History](history.md#asgards-destruction-and-ackirbias-response). For Ackirbia's later military and investigative response, see [Ackirbia after Asgard's destruction](#ackirbia-after-asgards-destruction).
 
 ## Former invaders who remained
 
