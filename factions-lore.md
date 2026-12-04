@@ -62,6 +62,8 @@ Ackirbia handled much of Asgard's day-to-day operation and consequently facilita
 
 Ackirbia's defensive role at Asgard was shaped by the Great War. When a major breach nearly overwhelmed the defenders, Ackirbia's leader initiated the decisive potion counterattack. After the war, Asgard was repaired mostly by Ackirbia, and the community continued to maintain and develop the shared fortress. This included the later secret passages, the advanced shield generator, and the underground complex. Ackirbia also used Asgard's Laboratory for research and development, while the Arsenal and Archive preserved powerful equipment and custom items for the wider community's continuity. The postwar fortress and its facilities are described in [Asgard](places-lore.md#asgard); the broader chronology is in [History](history.md#the-great-war-of-2016).
 
+Following the Great War, Ackirbia vowed that once it had sufficiently industrialized and militarized, it would become a defender of Asgard. This was a commitment toward a future role, not a claim that Ackirbia had already reached that level of industrial or military development at the time.
+
 ### The Great War and rebuilding
 
 During the Great War of 2016, Ackirbia was nearly destroyed and its ships were destroyed. The surviving Ackirbians evacuated to Asgard. In the defense of Asgard, when a major breach brought the defenders close to defeat, Ackirbia's leader launched a devastating counterattack using potions. This contribution is established, but the leader's name, potion types, number of ships and evacuees, detailed tactics, and Ackirbia's casualty total are not recorded. The wider campaign and its limits are described in [History](history.md#the-great-war-of-2016).
