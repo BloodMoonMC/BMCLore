@@ -13,7 +13,7 @@ Labels are used to keep evidence clear:
 - **Inference** identifies a conclusion drawn from the pattern of evidence rather than a directly recorded fact.
 - **Unresolved** identifies a question for which the record supplies no answer.
 
-Place and community entries add detail without repeating this full narrative: see [places-lore.md](places-lore.md) for [Spawn](places-lore.md#spawn), [Asgard](places-lore.md#asgard), [Ackirbia](places-lore.md#ackirbia), [Legio Fulmonata's town](places-lore.md#legio-fulmonatas-town), and the [Arctic Fortress](places-lore.md#arctic-fortress); see [factions-lore.md](factions-lore.md) for [Ackirbia](factions-lore.md#ackirbia), [Legio Fulmonata](factions-lore.md#legio-fulmonata), the [defenders](factions-lore.md#the-defenders), and the [former invaders who remained](factions-lore.md#former-invaders-who-remained).
+Place and community entries add detail without repeating this full narrative: see [places-lore.md](places-lore.md) for [Spawn](places-lore.md#spawn), [Asgard](places-lore.md#asgard), [Ackirbia](places-lore.md#ackirbia), [Legio Fulmonata's town](places-lore.md#legio-fulmonatas-town), the [Arctic Fortress](places-lore.md#arctic-fortress), and [Teal Deer Valley](places-lore.md#teal-deer-valley); see [factions-lore.md](factions-lore.md) for [Ackirbia](factions-lore.md#ackirbia), [Legio Fulmonata](factions-lore.md#legio-fulmonata), the [defenders](factions-lore.md#the-defenders), and the [former invaders who remained](factions-lore.md#former-invaders-who-remained).
 
 ### Before the invasion
 

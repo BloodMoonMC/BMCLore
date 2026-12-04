@@ -53,3 +53,15 @@ After the war, Legio attempted to reconstruct the town and managed a partial reb
 The Arctic Fortress was not discovered by the Great War invaders and remained untouched during the conflict. No participation in the war is established. The available history gives no further details about its inhabitants, defenses, exact location, condition, or later fate; its survival from this invasion does not establish what happened to it afterward.
 
 See the [Great War account](history.md#the-great-war-of-2016) for its place in the wider campaign. Any further description should wait for supporting lore.
+
+## Teal Deer Valley
+
+Teal Deer Valley was a small, lavish town in a picturesque valley between two mountains. Its settlement consisted of the main town, a large wheat field, and a prominent windmill. It was almost entirely residential. Despite its size and residential character, the town attracted visitors from across the server because it was home to the **Teal Deer Valley Brewery**.
+
+The brewery was owned by **Jasper Whitmore** and produced exclusive custom beverages. Its offerings ranged from fun, delectable drinks to powerful elixirs intended to help with exploration and combat. Jasper was fair but strict with his employees. For more about him, see [Jasper Whitmore](characters.md#jasper-whitmore).
+
+**Sabrina** worked at the brewery before becoming Dark Lord Sabrina. She assisted with brewery operations and served drinks. A coworker frequently made mistakes, stole beverages, and secretly sold them. Through a combination of circumstance and the coworker's deliberate lies, Sabrina was often blamed for the coworker's actions. Sabrina's temper and outbursts also contributed to Jasper dismissing her.
+
+After her dismissal, Sabrina tried to clear her name and sought to be rehired. She asked other players to vouch for her, and some did, but Jasper refused to hear her. He appeared annoyed by the dispute and would not consider her account. Some people associated with Teal Deer Valley mocked Sabrina. It was also alleged that someone from the town vandalized her home; the allegation is not confirmed, and Sabrina's place of residence at the time is unknown. Sabrina sought help from Ackirbia's leader, who declined to intervene despite normally trying to resolve disputes peacefully. She came to loathe Jasper and especially the unnamed coworker.
+
+The town was abandoned sometime after Sabrina became Dark Lord Sabrina. Jasper never clearly explained why the town was abandoned, and the reason for his refusal to hear Sabrina is likewise unknown. Shortly after leaving Teal Deer Valley, he founded Mt. Sijasta. The record does not establish any cause-and-effect relationship between Sabrina's dispute, the abandonment, and the founding of Mt. Sijasta. The coworker's name, the town's exact dates, and what happened to its residents and buildings are unknown. Sabrina's later transformation is not detailed here.
