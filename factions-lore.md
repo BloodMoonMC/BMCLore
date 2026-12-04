@@ -68,6 +68,18 @@ During the Great War of 2016, Ackirbia was nearly destroyed and its ships were d
 
 After the war, Ackirbia rebuilt rapidly. In time it became the dominant power on the server. That rise followed a period of reconstruction and later expansion; the surviving account does not give a precise year-by-year sequence or quantify the resources available to it.
 
+### The mistaken airstrike and its aftermath
+
+At an unspecified point in Ackirbia's history, two players had repeatedly attacked and griefed another group. Ackirbia decided to intervene and stop the attacks by striking the griefers' base with airships. The information Ackirbia had about the location of the intended target was faulty. The airships instead struck and destroyed the home of one of Sabrina's close friends.
+
+The strike killed the friend who lived there and all of the home's pets. There were many pets, and Sabrina was particularly fond of several of them. The destruction was therefore not merely a mistaken attack on an empty or replaceable structure: it killed a person and the animals kept in that home, and devastated the surviving residents and those close to them.
+
+Ackirbia did not initially accept that it had struck the wrong location. It believed people who reported the mistake were lying. Eventually, the facts became clear and Ackirbia fully acknowledged its error. It apologized and gave monetary compensation to the surviving residents. They were also allowed to build a pink-themed café they had been planning for weeks. The café, named **MaidDonald's**, was built inside Asgard so that everyone would see it. The residents had originally intended to build it near their home before it was destroyed. See [MaidDonald's café](places-lore.md#maiddonalds-café) for its place-specific account.
+
+Ackirbia's eventual admission, apology, compensation, and permission to build the café are established parts of the aftermath. They did not reverse the deaths or restore the home, its occupants, or its pets. Sabrina was already deeply resentful toward Ackirbia's leader for declining to help her in the Teal Deer Valley dispute. The airstrike tragedy further damaged her faith in Ackirbia and, ultimately, in the wider world. It should be understood as an additional event in her gradual deterioration, not as the beginning or sole cause of her hostility. Her personal response and the broader sequence are documented in [Sabrina's biography](characters.md#sabrina) and [History](history.md).
+
+The exact date of the strike, the names of the two griefers, the group they had attacked, the identity of the destroyed home's owner, the names of the surviving residents, and the detailed decision-making and intelligence process behind Ackirbia's intervention are not established here. No further motive or deliberate intent should be inferred from the mistaken strike.
+
 ### Government, wealth, and expansion
 
 Ackirbia developed into an empire under a leader who remained associated with it from its founding through its final destruction. The leader's identity is not established in the available account. Ackirbia accumulated great wealth, expanded its territory and influence, and became a major military and technological power. Its rise included industrialization and technological advancement, airships, military expansion, and a defensive doctrine. The scope of these developments is established at a broad level; particular inventions, units, campaigns, borders, laws, and institutional structures are not specified here.

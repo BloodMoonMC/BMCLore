@@ -33,11 +33,18 @@ This document separates established canon from beliefs and unanswered questions.
 - The phenomenon can occur naturally and is not necessarily caused by something happening in the world.
 - In-world accounts should not explain an occurrence through an administrative or gameplay command.
 
-### Sabrina
+### Sabrina and the Blood Moon
 
-- Dark Lord Sabrina is an in-game character who has been witnessed triggering Blood Moons. This ability has been observed; it is not merely a rumor.
-- Sabrina cannot always trigger a Blood Moon at will and is not responsible for every Blood Moon.
+Sabrina is the character's canonical in-universe name, including after her transformation. Following that transformation, **Dark Lord** may be used as a descriptive designation; it is not part of her name. Older compound references should be normalized to Sabrina or, where a title is appropriate, to the Dark Lord.
+
+- Sabrina has been witnessed triggering Blood Moons. This ability has been observed; it is not merely a rumor.
+- She cannot always trigger a Blood Moon at will and is not responsible for every Blood Moon.
 - Players do not know these limits or the full extent of her responsibility.
+- Before her transformation, Sabrina sought the forces behind the Blood Moon because she knew of its supernatural nature and wanted a means to act against those she believed had wronged her. She did not initially expect to become a powerful being herself.
+- She was offered the chance to become a demi-goddess of immense power in exchange for her soul and loyalty. She accepted willingly and with an understanding of the fundamental terms. The bargain bound her to the interests of the Blood Moon.
+- The identity of the party that made the offer, the exact means by which Sabrina reached the forces behind the Blood Moon, the mechanics of the transformation, and the precise nature and limits of her resulting bond remain unknown.
+
+The bargain does not establish that Sabrina created the Blood Moon or the Blood Moon Realm, rules the Realm, controls all Blood Moons, or draws all of her power from the Realm. Her exact relationship with the Realm and the wider forces behind the phenomenon remains unresolved. Her demonstrated ability to trigger some Blood Moons must not be generalized into responsibility for every occurrence.
 
 ## In-world beliefs, rumors, and theories
 
