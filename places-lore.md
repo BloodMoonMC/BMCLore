@@ -4,17 +4,27 @@ This document records place-specific facts. For the full chronology of the Great
 
 ## Asgard
 
-### Established role in the Great War
+### Identity and role
 
-Asgard was a capital project that became the principal resistance stronghold during the Great War of 2016. After communities were attacked, survivors gathered there, including Ackirbians evacuated from their nearly destroyed home and members of Legio Fulmonata after their town fell. Asgard's formidable fortifications made it difficult to capture.
+Asgard was a capital project that became the principal resistance stronghold during the Great War of 2016. The description “capital project” is established, but the polity for which it was intended, its political status, and whether it was completed are unknown. Asgard was distinct from both Ackirbia and Legio Fulmonata's town.
 
-The invaders assaulted Asgard for approximately two to three hours. A major breach nearly resulted in defeat, but Ackirbia's leader initiated a devastating potion counterattack. The defenders eventually gained the upper hand through attrition, equipment recovery, and control of the invaders' remaining respawn location. These are the accepted broad elements of the battle; the surviving account does not give a precise sequence, detailed tactics, or a mechanical description of the respawn location. Asgard was repaired after the war, though the extent and timing of the repairs are unknown.
+The surviving accounts establish Asgard as a fortified place, difficult to capture, but do not preserve a description of its architecture or layout. Its precise location, map or coordinates, builders, population, construction history, districts, and exact defenses are unknown. There is no established description of ordinary life there, its institutions, economy, or intended residents beyond its role as a capital project and wartime refuge.
 
-Defenders shared the aim of defending Asgard and killing the invaders. Some specific tasks were assigned, including collecting or destroying equipment from fallen invaders, but an overall command structure is not established. Legio Fulmonata's survivors were exceptionally effective per fighter in killing invaders and destroying their equipment, and suffered heavy losses. See [the defender communities](factions-lore.md#the-defenders) and [Legio Fulmonata](factions-lore.md#legio-fulmonata).
+### Refuge and resistance stronghold
 
-### Unresolved details
+After communities were attacked during the Great War, survivors gathered at Asgard. They included Ackirbians evacuated from their nearly destroyed home and members of Legio Fulmonata after their town fell. Asgard thus served as a gathering point for displaced communities as well as the principal resistance stronghold. The accounts do not establish the number of people who took refuge there, how long they stayed, or whether all defenders lived within the fortified site.
 
-The available account does not establish Asgard's precise location, map or coordinates, builders, population, complete political status, construction history, layout, or exact defenses. “Capital project” does not establish what polity it was intended to serve as capital of or whether construction was completed. Its fate beyond being repaired after the war is not described.
+The invaders assaulted Asgard for approximately two to three hours. A major breach nearly resulted in defeat, but Ackirbia's leader initiated a devastating potion counterattack. The defenders eventually gained the upper hand through attrition, equipment recovery, and control of the invaders' remaining respawn location. These are the accepted broad elements of the battle; the surviving account does not give a precise sequence, detailed tactics, or a mechanical description of the respawn location. The location is not identified as Spawn.
+
+Defenders shared the aim of defending Asgard and killing the invaders. Some specific tasks were assigned, including collecting or destroying equipment from fallen invaders, but an overall command structure is not established. Legio Fulmonata's survivors were exceptionally effective per fighter in killing invaders and destroying their equipment, and suffered heavy losses. See [the defender communities](factions-lore.md#the-defenders), [Legio Fulmonata](factions-lore.md#legio-fulmonata), and the [Great War chronology](history.md#the-great-war-of-2016).
+
+### Repair, destruction, and aftermath
+
+Asgard was repaired after the Great War. The extent, timing, builders, cost, and final condition of these repairs are not recorded. Its later destruction is established in the history of Ackirbia's fall: Sabrina destroyed Asgard in an event associated with an exceptional Blood Moon. The record does not establish the exact date, sequence, means, or physical extent of the destruction, nor whether any portion of the site survived. The Blood Moon's established properties and the limits on what is known about Sabrina's ability are described in [Blood Moon Lore](sources/bloodmoon-lore.md).
+
+Asgard's destruction became a defining trauma for Ackirbia. Ackirbia feared that Sabrina might return or threaten it again, and responded with heightened military preparation, weapons research, shipbuilding, and visible investigations of people believed to have encountered Sabrina or to have sided with her. The investigations were driven by suspicion and mistaken evidence, not established deliberate misconduct. Some people were wrongfully convicted, occasionally damaging Ackirbia's relationships with the wider community. These developments and their later easing are detailed in [History](history.md#asgard-destruction-and-ackirbias-response) and [Factions](factions-lore.md#ackirbia-after-asgards-destruction).
+
+The Blood Sentinels are associated with the post-destruction Ackirbian period in the historical account, but the available record does not establish their founding, membership, command, precise duties, or the degree to which they participated in the investigations or military preparations. Those details remain open rather than being inferred from the group's name. See [Blood Sentinels](factions-lore.md#blood-sentinels).
 
 Asgard is not Legio Fulmonata's town. Legio's town fell during the war; its survivors later fought at Asgard and afterward attempted to rebuild their own settlement. The relationship between the two places beyond these events is unknown.
 
@@ -30,7 +40,7 @@ Ackirbia began as a personal coastal settlement, grew into a trading town, and e
 
 During the Great War of 2016, Ackirbia was nearly destroyed, including the destruction of its ships. Its survivors evacuated to Asgard, where Ackirbia's leader later initiated the devastating potion counterattack during the defenders' near-defeat. The leader's identity and the number of ships or evacuees are unknown. Ackirbia rebuilt after the war and its settlement grew into an industrial city as the empire rose to dominance.
 
-Ackirbia and its empire were ultimately destroyed by Sabrina in association with an exceptional Blood Moon. The destruction left little or nothing of the empire. The city, its districts, maritime facilities, and resort belong to the lost Ackirbian settlement; the precise sequence and extent of physical destruction are not documented. Some Ackirbians survived, but their later whereabouts are unknown. The possibility that the leader also survived remains a claim, not a confirmed fact. For the faction's political and military history, see [Ackirbia](factions-lore.md#ackirbia); for the broader chronology, see [history](history.md#ackirbias-rise-revolt-and-fall). The setting's established Blood Moon canon and unresolved questions are in [Blood Moon Lore](bloodmoon-lore.md).
+Ackirbia and its empire were ultimately destroyed by Sabrina in association with an exceptional Blood Moon. The destruction left little or nothing of the empire. The city, its districts, maritime facilities, and resort belong to the lost Ackirbian settlement; the precise sequence and extent of physical destruction are not documented. Some Ackirbians survived, but their later whereabouts are unknown. The possibility that the leader also survived remains a claim, not a confirmed fact. For the faction's political and military history, see [Ackirbia](factions-lore.md#ackirbia); for the broader chronology, see [history](history.md#ackirbias-rise-revolt-and-fall). The setting's established Blood Moon canon and unresolved questions are in [Blood Moon Lore](sources/bloodmoon-lore.md).
 
 ## Legio Fulmonata's town
 

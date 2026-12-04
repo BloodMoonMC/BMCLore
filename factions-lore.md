@@ -32,7 +32,7 @@ The final stand was marked by a shared aim: defend Asgard and kill the invaders.
 
 After the war, Legio's surviving members tried to rebuild their settlement. They partially reconstructed the town, but losses of people and material prevented a full recovery. Legio remained recognizable for a time, yet it no longer had the manpower and resources that had supported its former size, prosperity, and defenses.
 
-Blood Moons consequently became more difficult for the weakened community to resist. This is a statement about Legio's diminished ability to withstand them, not a claim that the war caused, summoned, or altered the Blood Moon phenomenon. The phenomenon's established nature and unresolved questions are documented in [Blood Moon Lore](bloodmoon-lore.md).
+Blood Moons consequently became more difficult for the weakened community to resist. This is a statement about Legio's diminished ability to withstand them, not a claim that the war caused, summoned, or altered the Blood Moon phenomenon. The phenomenon's established nature and unresolved questions are documented in [Blood Moon Lore](sources/bloodmoon-lore.md).
 
 ### Disappearance and competing accounts
 
@@ -78,11 +78,21 @@ The revolt exposed the limits of imperial control and became a central part of A
 
 ### Destruction and aftermath
 
-Ackirbia was destroyed by Sabrina, in association with an exceptional Blood Moon. The empire was left with little or nothing of its former substance and ceased to exist as a functioning power. The destruction of the empire is established; the precise sequence, timing, and full mechanism of the final event are not. Do not expand the exceptional Blood Moon into a general explanation for other historical losses. The established nature of Blood Moons, Sabrina's witnessed ability to trigger some of them, and the limits of what is known are set out in [Blood Moon Lore](bloodmoon-lore.md).
+Ackirbia was destroyed by Sabrina, in association with an exceptional Blood Moon. The empire was left with little or nothing of its former substance and ceased to exist as a functioning power. The destruction of the empire is established; the precise sequence, timing, and full mechanism of the final event are not. Do not expand the exceptional Blood Moon into a general explanation for other historical losses. The established nature of Blood Moons, Sabrina's witnessed ability to trigger some of them, and the limits of what is known are set out in [Blood Moon Lore](sources/bloodmoon-lore.md).
 
 Some Ackirbians survived. Their current whereabouts, activities, and relationships are unknown. It is considered likely that most continued as ordinary players, but this is a probable interpretation rather than a documented collective fate. There is no established successor government, organized restoration, or surviving central Ackirbian authority.
 
 It is claimed, but not confirmed, that Ackirbia's leader survived and may still be around. There is little to nothing left of the empire itself regardless of whether the leader survived. No reliable account establishes where the leader went, how they survived, or what they did afterward. The leader's fate and the survivors' lives remain unresolved mysteries, not invitations to invent a definitive explanation.
+
+### Ackirbia after Asgard's destruction
+
+Asgard's destruction left Ackirbia fearing that Sabrina might return or threaten it again. Ackirbia's response included major military expansion, weapons research, and shipbuilding. Its security response was highly visible: it openly investigated people who had encountered Sabrina and scrutinized people suspected of supporting or siding with her. The investigation effort reflected genuine fear of Sabrina, but suspicion sometimes led to poor judgments.
+
+The investigations were prompted by mistaken evidence or suspicion, not deliberate fabrication or a proven pattern of investigators abusing their authority. Some innocent people were nevertheless wrongfully convicted. These cases, in particular, caused friction between Ackirbia and members of the wider community. The record does not identify the people investigated, the number or duration of convictions, the evidence involved, or any formal review or remedy.
+
+Ackirbia's heightened investigative posture eventually eased significantly. It did not return to the comparatively relaxed posture it had maintained before Asgard's destruction. The episode therefore marks a lasting shift in Ackirbia's threat perception, even though the most intense scrutiny did not continue indefinitely. The chronology and the distinction between the confirmed event and unresolved details are set out in [History](history.md#asgard-destruction-and-ackirbias-response); the place account is in [Asgard](places-lore.md#asgard).
+
+The Blood Sentinels are associated with this period, but their exact relationship to Ackirbia's response is not preserved in the available account. The record does not establish whether they conducted investigations, carried out military duties, developed weapons, or had another function. See [Blood Sentinels](#blood-sentinels) for the limits of what is currently established.
 
 ### Evidence, server history, and open questions
 
@@ -97,6 +107,12 @@ The defenders were the people and surviving communities who gathered to resist t
 Defenders shared the objective of defending Asgard and killing the invaders. The evidence records some specific assignments, such as collecting or destroying equipment from fallen invaders, but does not establish a unified command structure or an overall commander. The decisive defense involved an assault lasting roughly two to three hours, a breach that nearly caused defeat, Ackirbia's leader's potion counterattack, and a later shift in the defenders' favor through attrition, equipment recovery, and control of the invaders' remaining respawn location. The exact order and mechanics are unknown.
 
 Legio Fulmonata's surviving members were the most effective per fighter among the defending groups in kills and enemy equipment destroyed, and suffered heavy losses. This does not establish that Legio had the largest contingent or highest total casualties. The records do not identify every defending community or individual. See [Asgard](places-lore.md#asgard) and the complete [history](history.md#the-great-war-of-2016).
+
+## Blood Sentinels
+
+The Blood Sentinels are named in connection with the lore surrounding Asgard and Ackirbia's later response to its destruction. Their association with this period is established, but their institutional identity and actions are not described in the surviving account. No founding date, membership, leadership, size, location, chain of command, relationship to Ackirbia's government or armed forces, or specific mission is established here.
+
+In particular, the title “Blood Sentinels” is not enough to conclude that the group caused or directed Ackirbia's investigations, conducted wrongful convictions, developed weapons, or belonged to a particular military branch. Those connections remain unknown unless further canon specifies them. For established post-destruction Ackirbian policy and its effects, see [Ackirbia after Asgard's destruction](#ackirbia-after-asgards-destruction), [Asgard](places-lore.md#asgard), and [the historical account](history.md#asgard-destruction-and-ackirbias-response).
 
 ## Former invaders who remained
 
