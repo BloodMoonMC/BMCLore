@@ -1,0 +1,330 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"package",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 229.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/home/christian/Development/Minecraft/BMCLore"
+	],
+	"file_history":
+	[
+		"/tmp/fz3temp-2/leaf-global.yml",
+		"/tmp/fz3temp-2/config 2.yml",
+		"/tmp/fz3temp-2/config.yml",
+		"/tmp/fz3temp-2/purpur.yml",
+		"/tmp/fz3temp-2/spigot.yml",
+		"/tmp/fz3temp-2/bukkit.yml",
+		"/tmp/fz3temp-2/paper-world-defaults.yml",
+		"/tmp/fz3temp-2/paper-global.yml",
+		"/home/christian/.codex/.chatgpt-projects/g-p-6af513d0128c819180a8259c5ca524a0/wanderingtrades-food-misc.yml",
+		"/tmp/fz3temp-2/protected_snow_ice.yml",
+		"/tmp/fz3temp-2/config 8.yml",
+		"/tmp/fz3temp-2/messages.yml",
+		"/tmp/fz3temp-2/config 5.yml",
+		"/tmp/fz3temp-2/config 6.yml",
+		"/tmp/fz3temp-2/config 7.yml",
+		"/tmp/fz3temp-2/config 4.yml",
+		"/tmp/fz3temp-2/announcements.yml",
+		"/tmp/fz3temp-2/server.properties",
+		"/tmp/fz3temp-2/climate.yml",
+		"/tmp/fz3temp-2/config 3.yml",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGLoot-copy/pom.xml",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGMood/README.md",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/Seasons/.clientrules/project.md",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/Seasons/.clientrules/memory-bank.md",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGLoot-copy/.git/index",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGLoot-copy/.github/workflows/publish.yml",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGMood/.gitignore",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGMood/RPGMood-BMC-1.15.1-source/.gitignore",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGMood/.clinerules/memory-bank.md",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGLoot/.clineignore",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGMood/.clineignore",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGMood/.clinerules/project.md",
+		"/home/christian/Downloads/lang.yml.txt",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGMood/memory-bank/projectbrief.md",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGLoot/.gitignore",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGLoot/.clientrules/project.md",
+		"/mnt/2tb_hdd/NextCloud/Documents/cline-papermc-guide(1).md",
+		"/tmp/pid-213258/cline-papermc-guide.md",
+		"/home/christian/Downloads/writing-block.md",
+		"/home/christian/Development/Minecraft/RPGLoot/.clinerules/memory-bank.md",
+		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGLoot/.clientrules/memory-bank.md",
+		"/mnt/2tb_hdd/NextCloud/Minecraft/26.3/Custom Datapacks/loot-table-test-grid.txt",
+		"/mnt/2tb_hdd/NextCloud/Minecraft/26.3/Documents/Datapack-Chest-Loot-Table-Inventory.md",
+		"/home/christian/Development/Minecraft/RPGLoot/.gitignore",
+		"/home/christian/.codex/attachments/7b6abe75-e7b4-4fd8-a612-82a283d24b2e/Pasted text.txt",
+		"/mnt/2tb_hdd/NextCloud/Minecraft/26.3/Documents/Datapack-Chest-Loot-Table-Inventory.txt",
+		"/run/user/1000/kio-fuse-pQOvPL/sftp/ackirb%40gmail.com#8d742144@host.bloodmoonmc.com:5657/plugins/RPGMood/playerdata/35636235-d262-499b-908c-5dd987124c11.yml",
+		"/run/user/1000/kio-fuse-pQOvPL/sftp/ackirb%40gmail.com#8d742144@host.bloodmoonmc.com:5657/plugins/RPGLoot/config.yml",
+		"/run/user/1000/kio-fuse-pQOvPL/sftp/ackirb%40gmail.com#8d742144@host.bloodmoonmc.com:5657/plugins/Lands/config.yml",
+		"/mnt/2tb_hdd/NextCloud/Minecraft/26.3/Plugins/Lands/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/RPGLoot/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/GraveDiggerX/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/RPGMood/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/BloodMoonPlus/items.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/BloodMoonPlus/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/BloodMoonPlus/loot.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/BloodMoonPlus/bosses.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/vane-trifles/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/RPGMood/farming.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/banco/settings.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/BloodMoonPlus/worlds/world/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/Essentials/rules.txt",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/Essentials/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/Essentials/messages/messages_en.properties",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/23d6b3ac/plugins/Essentials/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/BloodMoonPlus/locales/en.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/BloodMoonPlus/locales/locales.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/xApocalypse/config.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/xApocalypse/messages.yml",
+		"/home/christian/Downloads/current-bloodmoon-plugin.txt",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/LevelledMobs/rules.yml",
+		"/run/user/1000/kio-fuse-HRfwwU/sftp/pufferpanel@bmc-games-01:22/var/lib/pufferpanel/servers/87760e15/plugins/xApocalypse/data.yml",
+		"/mnt/2tb_hdd/Minecraft/Paid Things/EssentialsX Messages Configuration v1.0.8/Stable 2.21.2/messages_en.properties",
+		"/mnt/2tb_hdd/Torrents/Games/The.Henry.Stickmin/The.Henry.Stickmin.Collection/README.txt",
+		"/mnt/backups/CachyOS-Backup/info.txt",
+		"/home/christian/.config/qBittorrent/qBittorrent.conf",
+		"/home/christian/Documents/LINUX_TECH_TIPS.md",
+		"/home/christian/Downloads/log.txt",
+		"/home/christian/Documents/Gaming Tools/FCModInstaller/HOW TO USE.txt",
+		"/home/christian/Downloads/READ THIS.txt",
+		"/mnt/2tb_hdd/Torrents/Microsoft Office PRO Plus 2021 Retail Version 2108 Build 14326.20454 FULL [TheWindowsForum.com]/_ReadMe.txt",
+		"/mnt/2tb_hdd/Torrents/Microsoft Office PRO Plus 2021 Retail Version 2108 Build 14326.20454 FULL [TheWindowsForum.com]/Activator/KMS_VL_ALL_AIO.cmd.txt",
+		"/mnt/2tb_hdd/Torrents/Microsoft Office PRO Plus 2021 Retail Version 2108 Build 14326.20454 FULL [TheWindowsForum.com]/Activator/KMS_VL_ALL_AIO.cmd",
+		"/home/christian/Downloads/KMS_VL_ALL_AIO.cmd.txt",
+		"/mnt/2tb_hdd/Torrents/Microsoft Office PRO Plus 2021 Retail Version 2108 Build 14326.20454 FULL [TheWindowsForum.com]/Activator/_ReadMe.txt",
+		"/home/christian/.local/share/Steam/steamapps/compatdata/24780/pfx/drive_c/users/steamuser/My Documents/SimCity 4/Plugins/NAM.log",
+		"/home/christian/.local/share/Steam/steamapps/common/SimCity 4 Deluxe/Plugins/HippoTank Demand Fix/readme.txt",
+		"/home/christian/Documents/dark_wood_guide.txt",
+		"/home/christian/.local/share/Steam/steamapps/common/SimCity 4 Deluxe/Plugins/SpacePort Fix Mod/Readme.txt",
+		"/home/christian/Documents/Media Server Notes.md"
+	],
+	"find":
+	{
+		"height": 55.0
+	},
+	"find_in_files":
+	{
+		"height": 147.0,
+		"where_history":
+		[
+			"<current file>",
+			""
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"minimum",
+			"RARE",
+			"leaf",
+			"fm",
+			"fma",
+			"http",
+			"info",
+			"AAAAAA",
+			"aaaaaa",
+			"error",
+			"command",
+			"leaf",
+			"canopy",
+			"snow",
+			"dep",
+			"12",
+			"layer",
+			"luck",
+			"health",
+			"despawn-range",
+			"risk",
+			"project.md",
+			"project.",
+			"projectb",
+			"risk",
+			"LEGENDARY",
+			"dungeon",
+			"kaisyn:",
+			"kaisyn",
+			"COMMON",
+			"nova_structures:",
+			"sql",
+			"SQL",
+			"sql",
+			"loot",
+			"bliz",
+			"jimmy",
+			"skull",
+			"horde",
+			"$",
+			"night",
+			"night_exe",
+			"night",
+			"night_exe",
+			"survivor",
+			"structur",
+			"structure",
+			"chest",
+			"ches",
+			"chest",
+			"18",
+			"180",
+			"bmc-hq.serveminecraft.net",
+			"windows",
+			"alt",
+			"qemu"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+			"RARE",
+			"",
+			"LEGENDARY",
+			"",
+			"100.98.61.99"
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 38.0
+	},
+	"input":
+	{
+		"height": 0.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "BMCLore.sublime-project",
+	"replace":
+	{
+		"height": 72.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": true,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 244.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
