@@ -44,13 +44,27 @@
 	},
 	"expanded_folders":
 	[
-		"/home/christian/Development/Minecraft/BMCLore"
+		"/home/christian/Development/Minecraft/BMCLore",
+		"/home/christian/Development/Minecraft/BMCLore/staging"
 	],
 	"file_history":
 	[
-		"/tmp/fz3temp-2/leaf-global.yml",
-		"/tmp/fz3temp-2/config 2.yml",
+		"/home/christian/Development/Minecraft/BMCLore/characters.md",
+		"/home/christian/Development/Minecraft/BMCLore/history.md",
 		"/tmp/fz3temp-2/config.yml",
+		"/home/christian/Development/Minecraft/Mods/ChunkSweep/.gitignore",
+		"/home/christian/.local/share/PrismLauncher/instances/26.3 Baritone/minecraft/config/chunksweep.properties",
+		"/home/christian/Development/Minecraft/BMCLore/.gitignore",
+		"/tmp/fz3temp-2/config 2.yml",
+		"/tmp/fz3temp-2/config 3.yml",
+		"/home/christian/.local/share/PrismLauncher/instances/26.3 [Fabric]/minecraft/xaero/minimap/Multiplayer_host.bloodmoonmc.com/dim%0/mw$default_1.txt",
+		"/mnt/2tb_hdd/NextCloud/Minecraft/26.3/Resource Packs/bloodmoonmc_1.21.x-0.3/overlay_34_55/assets/minecraft/shaders/core/rendertype_text.vsh",
+		"/mnt/2tb_hdd/NextCloud/Minecraft/26.3/Resource Packs/bloodmoonmc_1.21.x-0.3/assets/minecraft/lang/en_us.json",
+		"/home/christian/Development/Minecraft/BMCLore/staging/characters.md",
+		"/home/christian/.codex/.chatgpt-projects/g-p-6b103c710b24819197d678ba1e0bfaaa/drafts/history.md",
+		"/home/christian/.codex/.chatgpt-projects/g-p-6b103c710b24819197d678ba1e0bfaaa/drafts/characters.md",
+		"/home/christian/Development/Minecraft/BMCLore/factions-lore.md",
+		"/tmp/fz3temp-2/leaf-global.yml",
 		"/tmp/fz3temp-2/purpur.yml",
 		"/tmp/fz3temp-2/spigot.yml",
 		"/tmp/fz3temp-2/bukkit.yml",
@@ -67,7 +81,6 @@
 		"/tmp/fz3temp-2/announcements.yml",
 		"/tmp/fz3temp-2/server.properties",
 		"/tmp/fz3temp-2/climate.yml",
-		"/tmp/fz3temp-2/config 3.yml",
 		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGLoot-copy/pom.xml",
 		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/RPGMood/README.md",
 		"/mnt/2tb_hdd/NextCloud/Development/Minecraft/Seasons/.clientrules/project.md",
@@ -141,7 +154,7 @@
 	],
 	"find":
 	{
-		"height": 55.0
+		"height": 38.0
 	},
 	"find_in_files":
 	{
@@ -157,6 +170,8 @@
 		"case_sensitive": false,
 		"find_history":
 		[
+			"level",
+			"min-",
 			"minimum",
 			"RARE",
 			"leaf",
